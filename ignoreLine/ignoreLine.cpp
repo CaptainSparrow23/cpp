@@ -1,0 +1,7 @@
+#include <iostream>
+#include <limits> // for std::numeric_limits
+
+inline void ignoreLine()
+{
+    std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+}
