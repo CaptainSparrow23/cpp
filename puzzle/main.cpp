@@ -33,6 +33,7 @@ public:
 private:
   int m_value{};
 };
+
 class Direction {
 public:
   enum Type { up, down, left, right };
